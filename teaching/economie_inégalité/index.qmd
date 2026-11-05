@@ -31,7 +31,7 @@ Un enseignement de troisième année à l'IUT de l'université de Bourgogne qui 
 <noscript>
   <p>JavaScript est requis pour changer de slide ici.
     Accédez directement :
-    <a href="CM1_slides.html">CM1</a>, <a href="CM2_slides.html">CM2</a>, <a href="CM3_slides.html">CM3</a>, <a href="CM4_slides.html">CM4</a>, <a href="CM5_slides.html">CM5</a>, <a href="CM6_slides.html">CM6</a>.
+    <a href="CM1_slides.html">CM1</a>, <a href="CM2_slides.html">CM2</a>, <a href="CM3_slides.html">CM3</a>, <a href="CM4_slides.html">CM4</a>, <a href="CM5_slides.html">CM5</a>, <a href="CM6_slides.html">CM6</a>, <a href="CM7_slides.html">CM7</a>.
   </p>
 </noscript>
 <script>
@@ -42,7 +42,8 @@ Un enseignement de troisième année à l'IUT de l'université de Bourgogne qui 
       { file: 'CM3_slides.html#/', label: 'Chapitre 3 - Définir les inégalités' },
       { file: 'CM4_slides.html#/', label: 'Chapitre 4 - Mesurer les inégalités' },
       { file: 'CM5_slides.html#/', label: 'Chapitre 5 - Les inégalités dans le monde et en France' },
-      { file: 'CM6_slides.html#/', label: 'Chapitre 6 - Les causes des inégalités : le salaire' },
+      { file: 'CM6_slides.html#/', label: 'Chapitre 6 - Les causes des inégalités : le travail' },
+      { file: 'CM7_slides.html#/', label: 'Chapitre 7 - Les causes des inégalités : le capital' },
     ], { storageKey: 'lastSlideSrc' });
   });
 </script>
@@ -81,8 +82,8 @@ Huit séances, huit chapitres. À partir du chapitre 2, chaque chapitre pose une
 3. Définir une inégalité. Revenu, patrimoine, redistribution, capital culturel et social.
 4. Mesurer les inégalités. Indicateurs, Gini, parts du haut et du bas, avant et après redistribution.
 5. L'état des inégalités dans le monde et en France. Évolution française, comparaisons internationales.
-6. Les causes des inégalités : le salaire. Capital humain, genre, territoires.
-7. Les causes des inégalités : le capital. Partage capital/travail, patrimoine, héritage.
+6. Les causes des inégalités : le travail. Capital humain, genre, territoires, partage capital/travail.
+7. Les causes des inégalités : le capital. Concentration du patrimoine, prix des actifs, héritage et droits de succession.
 8. Les politiques publiques de réduction des inégalités. Préventives et correctives.
 
 :::
