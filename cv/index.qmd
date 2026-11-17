@@ -1,0 +1,13 @@
+---
+title: "Curriculum Vitae"
+sidebar: false
+---
+
+::: {.cv-buttons}
+<a href="thomas_delcey_cv_en.pdf" class="home-link"><i class="bi bi-file-earmark-pdf"></i> CV (English)</a>
+<a href="thomas_delcey_cv_fr.pdf" class="home-link"><i class="bi bi-file-earmark-pdf"></i> CV (Français)</a>
+:::
+
+<object data="thomas_delcey_cv_en.pdf" type="application/pdf" class="cv-viewer">
+  <p>Your browser cannot display the PDF. <a href="thomas_delcey_cv_en.pdf">Download it here</a>.</p>
+</object>

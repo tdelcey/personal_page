@@ -5,6 +5,7 @@ project:
     - "**/*.qmd"
   resources:
     - CNAME
+    - cv/*.pdf
 
 website:
   site-url: "https://thomasdelcey.com/"

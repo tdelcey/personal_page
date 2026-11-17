@@ -23,6 +23,9 @@ listing:
 ![](assets/images/thomas-delcey.jpg){.home-portrait}
 
 ::: {.home-links}
+<a href="cv/" class="home-link">
+  <i class="bi bi-file-earmark-person"></i> CV
+</a>
 <a href="https://linkedin.com/in/thomas-delcey" class="home-link">
   <i class="bi bi-linkedin"></i> LinkedIn
 </a>
