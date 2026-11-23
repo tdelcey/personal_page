@@ -1,5 +1,5 @@
 ---
-title: "Do We “Simply not Know”? Finding the Future in Twentieth-Century Economics"
+title: "Do We “Simply not Know”? A History of How Economists Model the Future"
 author:
   - name: "Béatrice Cherrier"
     affiliation: "CNRS, Polytechnique Paris, CREST"
@@ -13,3 +13,9 @@ date: "2026-09-17"
 date-format: "YYYY-MM-DD"
 categories: "Working paper"
 ---
+
+### Links
+
+::: {.article-links}
+[HAL](https://hal.science/hal-05876025)
+:::
