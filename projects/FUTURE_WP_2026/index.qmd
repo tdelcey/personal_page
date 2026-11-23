@@ -12,7 +12,12 @@ author:
 date: "2026-09-17"
 date-format: "YYYY-MM-DD"
 categories: "Working paper"
+image: "picture.jpg"
 ---
+
+::: {.article-hero-image}
+![Why the future? A sample of recent press coverage on forecasting and the future, from the presentation of the paper.](picture.jpg)
+:::
 
 ### Links
 
