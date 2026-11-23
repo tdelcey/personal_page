@@ -14,3 +14,6 @@ upcoming/
 /.luarc.json
 
 .claude/
+
+# Built site: rendered and deployed by GitHub Actions
+docs/

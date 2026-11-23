@@ -5,7 +5,6 @@ author:
     email: thomdelcey@gmail.com
     affiliations:
       - name: Université de Bourgogne Europe
-engine: knitr
 format:
   html: default
 ---
