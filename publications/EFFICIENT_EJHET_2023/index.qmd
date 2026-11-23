@@ -8,7 +8,7 @@ date-format: "YYYY-MM-DD"
 categories: "Peer-reviewed article"
 citation:
   type: article-journal
-  container-title: "European Journal of History of Economic Thought"
+  container-title: "The European Journal of the History of Economic Thought"
   doi: "10.1080/09672567.2022.2108869"
   volume: 30
   issue: 1

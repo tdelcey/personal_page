@@ -4,7 +4,7 @@ subtitle: Database
 author: 
   - name: "Thomas Delcey"
     affiliation: "Université de Bourgogne"
-    email: "Thomas.delcey@u-bourgogne.fr"
+    email: "thomas.delcey@ube.fr"
   - name: "Aurelien Goutsmedt"
     affiliation: "UC Louvain; ICHEC"
     email: "aurelien.goutsmedt[at]uclouvain.be" 

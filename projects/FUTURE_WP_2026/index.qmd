@@ -19,6 +19,10 @@ image: "picture.jpg"
 ![Why the future? A sample of recent press coverage on forecasting and the future, from the presentation of the paper.](picture.jpg)
 :::
 
+### Abstract
+
+Most economic models speak about the future, yet economists do not see themselves as specialists of the future and seldom state what they take it to be: determined or open, reversible or not, repeating the past or not. They have nonetheless engaged with it in two ways: by modeling how economic agents see it, chiefly through expectations, and through assumptions that reveal how modelers themselves conceive it (stationarity, dynamics, horizon, reversibility). In doing so, they refined notions such as uncertainty, risk, time, intertemporal choice and expectations, which are also the categories through which historians of economics have studied this work. In this paper, we review both literatures: how economists have modeled the future over the past century, and how historians have documented these models. We argue that the canonical models of the 1940s and 1950s "tamed" the future by implicitly treating it as determinate, timeless and fictional. Later work in finance, in policy institutions and in theory sought, respectively, to price, to govern and to reopen this future.
+
 ### Links
 
 ::: {.article-links}

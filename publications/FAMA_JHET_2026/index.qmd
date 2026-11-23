@@ -1,10 +1,14 @@
 ---
 title: "The Dissemination of Fama (1970): A Bibliometric Analysis"
 author: Thomas Delcey
-date: "2026-17-09"
+date: "2026-09-17"
 date-format: "YYYY"
 categories: "Peer-reviewed article"
 image: "picture.jpg"
+citation:
+  type: article-journal
+  container-title: "Journal of the History of Economic Thought"
+  url: "https://hal.science/hal-05121997"
 ---
 
 ::: {.article-hero-image}
