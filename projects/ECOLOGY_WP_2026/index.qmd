@@ -1,5 +1,5 @@
 ---
-title: "How Do Ecological Concepts Diffuse in Economics? A Textual Analysis"
+title: "How Do Ecological Concepts Circulate in Economics?"
 authors:
   - name: "Thomas Delcey"
   - name: "Malo Mofakhami"
@@ -9,3 +9,6 @@ date-format: "YYYY-MM-DD"
 categories: "Working paper"
 ---
 
+### Abstract
+
+Which ecological concepts diffuse in economics, and who carries them? We analyze 800,000 EconLit article abstracts (1991–2020) using a vocabulary of 87 ecology-related terms. Our approach relies on several language models to resolve the polysemy of these terms and identify their ecological uses. The method lends itself both to an overall measurement of the discipline and to a detailed examination of a particular concept or issue. Drawing on JEL codes and the CNRS journal ranking, we then study the fields, methods and journals that carry these concepts.
