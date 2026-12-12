@@ -362,3 +362,11 @@
   border: 1px solid #dde3eb;
   border-radius: 6px;
 }
+
+/* ============================================================
+   Grands écrans : agrandir tout le site plutôt que laisser
+   de larges marges vides (la grille Quarto est en px fixes).
+   Portables et mobiles ne sont pas concernés.
+   ============================================================ */
+@media (min-width: 1600px) { html { zoom: 1.25; } }
+@media (min-width: 2200px) { html { zoom: 1.5; } }
