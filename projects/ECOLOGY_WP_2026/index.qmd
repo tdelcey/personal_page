@@ -2,12 +2,18 @@
 title: "How Do Ecological Concepts Circulate in Economics?"
 authors:
   - name: "Thomas Delcey"
+    affiliation: "Université de Bourgogne Europe"
   - name: "Malo Mofakhami"
     affiliation: "Université Sorbonne Paris Nord"
 date: "2026-09-17"
 date-format: "YYYY-MM-DD"
 categories: "Working paper"
+image: "picture.jpg"
 ---
+
+::: {.article-hero-image}
+![About 800,000 EconLit articles (1991–2020) mapped by their semantic similarity. In green, the 14.7% that use ecological concepts.](picture.jpg)
+:::
 
 ### Abstract
 
