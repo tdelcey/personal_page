@@ -30,5 +30,5 @@ This article analyzes the evolution of the _Revue Economique_ from its creation 
 ### Links
 
 ::: {.article-links}
-[DOI](https://doi.org/10.3917/reco.763.0363) · [Google Scholar](https://scholar.google.com/scholar?q=La%20Revue%20Economique%20%281950-2025%29%2C%20une%20perspective%20quantitative) · [HAL](https://shs.hal.science/halshs-05360642v1) · [Annexe en ligne](https://doi.org/10.5281/zenodo.15083220) · [Code](https://github.com/tdelcey/research/tree/main/revue_economique)
+[DOI](https://doi.org/10.3917/reco.763.0363) · [Google Scholar](https://scholar.google.com/scholar?q=La%20Revue%20Economique%20%281950-2025%29%2C%20une%20perspective%20quantitative) · [HAL](https://shs.hal.science/halshs-05360642v1) · [Annexe en ligne](https://doi.org/10.5281/zenodo.15083220) · [Code](https://github.com/tdelcey/revue_economique)
 :::
