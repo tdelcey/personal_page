@@ -3,7 +3,7 @@ title: "La Revue Economique (1950-2025), une perspective quantitative"
 author:
   - name: "Thomas Delcey"
     email: "thomas.delcey@ube.fr"
-  - name: "Ivan Ledzema"
+  - name: "Ivan Ledezma"
   - name: "Yann Giraud"
   - name: "Loïc Charles"
 date: "2025-09-09"
